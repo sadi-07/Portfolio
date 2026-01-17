@@ -1,7 +1,10 @@
 import Hero from '../sections/Hero';
 import About from '../sections/About';
 import Skills from '../sections/Skills';
+import Services from '../sections/Services';
+import Experience from '../sections/Experience';
 import Projects from '../sections/Projects';
+import Testimonials from '../sections/Testimonials';
 import Contact from '../sections/Contact';
 
 export default function Home() {
@@ -10,7 +13,10 @@ export default function Home() {
       <Hero />
       <About />
       <Skills />
+      <Services />
+      <Experience />
       <Projects />
+      <Testimonials />
       <Contact />
     </main>
   );
