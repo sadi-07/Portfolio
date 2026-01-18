@@ -36,7 +36,7 @@ export default function Testimonials() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <span className="text-accent font-mono text-sm tracking-wider">CLIENT FEEDBACK</span>
+          {/* <span className="text-accent font-mono text-sm tracking-wider">CLIENT FEEDBACK</span> */}
           <h2 className="text-4xl md:text-5xl font-bold mt-2">
             What People <span className="gradient-text">Say</span>
           </h2>

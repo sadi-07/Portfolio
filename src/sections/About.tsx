@@ -10,9 +10,9 @@ const highlights = [
 
 const stats = [
   { value: '10+', label: 'Projects Completed', color: 'from-primary to-neon-pink' },
-  { value: '3+', label: 'Years Experience', color: 'from-neon-cyan to-primary' },
+   { value: '1+', label: 'Years Experience', color: 'from-neon-cyan to-primary' },
   { value: '15+', label: 'Technologies', color: 'from-neon-pink to-primary' },
-  { value: '20+', label: 'Happy Clients', color: 'from-primary to-neon-cyan' },
+  { value: '4+', label: 'AI Master Projects', color: 'from-primary to-neon-cyan' },
 ];
 
 export default function About() {
@@ -29,7 +29,7 @@ export default function About() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <span className="text-accent font-mono text-sm tracking-wider">WHO I AM</span>
+          {/* <span className="text-accent font-mono text-sm tracking-wider">WHO I AM</span> */}
           <h2 className="text-4xl md:text-5xl font-bold mt-2">
             About <span className="gradient-text">Me</span>
           </h2>
@@ -54,8 +54,7 @@ export default function About() {
                 in writing clean code, continuous learning, and pushing the boundaries of what's possible.
               </p>
               <p className="text-muted-foreground text-lg leading-relaxed">
-                When I'm not coding, you'll find me exploring new technologies, contributing to open source, 
-                or sharing knowledge with the developer community.
+                When I'm not coding, you'll find me exploring new technologies or seeking knowledge from the developer community.
               </p>
             </div>
           </motion.div>

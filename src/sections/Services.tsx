@@ -11,7 +11,7 @@ const services = [
   {
     icon: Code,
     title: 'Frontend Development',
-    description: 'Building responsive, performant web applications using React, Next.js, and modern CSS frameworks.',
+    description: 'Building responsive, performant web applications using React, Next.js, and modern frameworks.',
     color: 'from-neon-cyan to-primary',
   },
   {
@@ -54,7 +54,7 @@ export default function Services() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <span className="text-accent font-mono text-sm tracking-wider">WHAT I OFFER</span>
+          {/* <span className="text-accent font-mono text-sm tracking-wider">WHAT I OFFER</span> */}
           <h2 className="text-4xl md:text-5xl font-bold mt-2">
             My <span className="gradient-text">Services</span>
           </h2>

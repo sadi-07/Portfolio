@@ -4,7 +4,7 @@ import { Radar, RadarChart, PolarGrid, PolarAngleAxis, ResponsiveContainer } fro
 const radarData = [
   { skill: 'React', value: 95 },
   { skill: 'Node.js', value: 85 },
-  { skill: 'TypeScript', value: 88 },
+  { skill: 'JavaScript', value: 88 },
   { skill: 'MongoDB', value: 80 },
   { skill: 'Next.js', value: 82 },
   { skill: 'Tailwind', value: 92 },
@@ -16,7 +16,7 @@ const skillCategories = [
     skills: [
       { name: 'React', level: 95 },
       { name: 'Next.js', level: 82 },
-      { name: 'TypeScript', level: 88 },
+      { name: 'JavaScript', level: 88 },
       { name: 'Tailwind CSS', level: 92 },
       { name: 'Framer Motion', level: 85 },
     ],
@@ -27,18 +27,18 @@ const skillCategories = [
       { name: 'Node.js', level: 85 },
       { name: 'Express', level: 82 },
       { name: 'MongoDB', level: 80 },
-      { name: 'PostgreSQL', level: 75 },
-      { name: 'GraphQL', level: 70 },
+      //{ name: 'PostgreSQL', level: 75 },
+      //{ name: 'GraphQL', level: 70 },
     ],
   },
   {
     title: 'Tools & Others',
     skills: [
-      { name: 'Git', level: 90 },
-      { name: 'Docker', level: 72 },
-      { name: 'AWS', level: 68 },
+      { name: 'Git', level: 96 },
+      //{ name: 'Docker', level: 72 },
+      { name: 'Firebase', level: 86 },
       { name: 'Figma', level: 75 },
-      { name: 'Linux', level: 78 },
+      //{ name: 'Linux', level: 78 },
     ],
   },
 ];
@@ -57,7 +57,7 @@ export default function Skills() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <span className="text-accent font-mono text-sm tracking-wider">WHAT I KNOW</span>
+          {/* <span className="text-accent font-mono text-sm tracking-wider">WHAT I KNOW</span> */}
           <h2 className="text-4xl md:text-5xl font-bold mt-2">
             My <span className="gradient-text">Skills</span>
           </h2>
@@ -72,7 +72,7 @@ export default function Skills() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h3 className="text-xl font-semibold mb-6 text-center">Core Competencies</h3>
+            <h3 className="text-3xl font-bold mb-6 text-center">Core Competencies</h3>
             <ResponsiveContainer width="100%" height={350}>
               <RadarChart data={radarData}>
                 <PolarGrid stroke="hsl(240 10% 20%)" />
@@ -108,7 +108,7 @@ export default function Skills() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: catIndex * 0.1 }}
               >
-                <h3 className="text-lg font-semibold mb-4 text-primary">{category.title}</h3>
+                <h3 className="text-xl font-semibold mb-4 text-primary">{category.title}</h3>
                 <div className="space-y-4">
                   {category.skills.map((skill, skillIndex) => (
                     <motion.div
@@ -119,7 +119,7 @@ export default function Skills() {
                       transition={{ delay: catIndex * 0.1 + skillIndex * 0.05 }}
                     >
                       <div className="flex justify-between mb-1">
-                        <span className="text-sm font-medium">{skill.name}</span>
+                        <span className="text-base">{skill.name}</span>
                         <span className="text-sm text-muted-foreground">{skill.level}%</span>
                       </div>
                       <div className="h-2 bg-secondary rounded-full overflow-hidden">

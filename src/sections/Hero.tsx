@@ -1,11 +1,13 @@
 import { motion } from 'framer-motion';
 import { Github, Linkedin, Twitter, ChevronDown } from 'lucide-react';
 import profilePhoto from '@/assets/profile-photo.jpg';
+import suit from '@/assets/Suit.jpg';
+import panjabi from '@/assets/Panjabi.jpg';
 
 const socialLinks = [
   { icon: Github, href: 'https://github.com/sadi-07', label: 'GitHub' },
-  { icon: Linkedin, href: 'https://linkedin.com/in/sadi', label: 'LinkedIn' },
-  { icon: Twitter, href: 'https://twitter.com/sadi', label: 'Twitter' },
+  { icon: Linkedin, href: 'https://www.linkedin.com/in/kmsadi2004/', label: 'LinkedIn' },
+  // { icon: Twitter, href: 'https://x.com/idiot_07___', label: 'Twitter' },
 ];
 
 export default function Hero() {
@@ -100,10 +102,10 @@ export default function Hero() {
               transition={{ delay: 0.7 }}
             >
               <a 
-                href="#contact" 
+                href="#" 
                 className="px-8 py-4 bg-gradient-to-r from-primary to-neon-pink text-primary-foreground rounded-xl font-semibold hover:opacity-90 transition-all neon-border text-center"
               >
-                Let's Talk
+                Download Resume
               </a>
               <a 
                 href="#projects" 
@@ -163,14 +165,17 @@ export default function Hero() {
               {/* Image container */}
               <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-background">
                 <img 
-                  src={profilePhoto} 
+                  
+                  src={panjabi}
+                  //src={suit} 
+                  //src={profilePhoto} 
                   alt="Khaled Mahmud Sadi"
                   className="w-full h-full object-cover"
                 />
               </div>
               
               {/* Floating badges */}
-              <motion.div 
+              {/* <motion.div 
                 className="absolute -right-4 top-10 glass-strong px-4 py-2 rounded-xl"
                 animate={{ y: [0, -10, 0] }}
                 transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
@@ -184,7 +189,7 @@ export default function Hero() {
                 transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 1 }}
               >
                 <span className="text-sm font-semibold text-accent">10+ Projects</span>
-              </motion.div>
+              </motion.div> */}
             </div>
           </motion.div>
         </div>

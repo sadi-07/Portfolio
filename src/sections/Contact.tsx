@@ -2,15 +2,15 @@ import { motion } from 'framer-motion';
 import { Mail, Phone, MapPin, Send, Github, Linkedin, Twitter } from 'lucide-react';
 
 const contactInfo = [
-  { icon: Mail, label: 'Email', value: 'sadi@email.com', href: 'mailto:sadi@email.com' },
-  { icon: Phone, label: 'Phone', value: '+880 1234 567890', href: 'tel:+8801234567890' },
-  { icon: MapPin, label: 'Location', value: 'Dhaka, Bangladesh', href: '#' },
+  { icon: Mail, label: 'Email', value: 'kmsadi2004@gmail.com', href: 'mailto:kmsadi2004@gmail.com' },
+  { icon: Phone, label: 'Phone', value: '+8801612117307', href: 'tel:+8801234567890' },
+  { icon: MapPin, label: 'Location', value: 'Chittagong, Bangladesh', href: '#' },
 ];
 
 const socialLinks = [
   { icon: Github, href: 'https://github.com/sadi-07', label: 'GitHub' },
-  { icon: Linkedin, href: 'https://linkedin.com/in/sadi', label: 'LinkedIn' },
-  { icon: Twitter, href: 'https://twitter.com/sadi', label: 'Twitter' },
+  { icon: Linkedin, href: 'https://www.linkedin.com/in/kmsadi2004/', label: 'LinkedIn' },
+  { icon: Twitter, href: 'https://x.com/idiot_07___', label: 'Twitter' },
 ];
 
 export default function Contact() {
@@ -28,7 +28,7 @@ export default function Contact() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <span className="text-accent font-mono text-sm tracking-wider">LET'S CONNECT</span>
+          {/* <span className="text-accent font-mono text-sm tracking-wider">LET'S CONNECT</span> */}
           <h2 className="text-4xl md:text-5xl font-bold mt-2">
             Get In <span className="gradient-text">Touch</span>
           </h2>
@@ -147,7 +147,7 @@ export default function Contact() {
             </div>
             
             {/* CTA */}
-            <div className="glass-strong rounded-3xl p-8 bg-gradient-to-br from-primary/10 to-neon-cyan/10 border-primary/20">
+            {/* <div className="glass-strong rounded-3xl p-8 bg-gradient-to-br from-primary/10 to-neon-cyan/10 border-primary/20">
               <h3 className="text-xl font-semibold mb-2">Ready to start a project?</h3>
               <p className="text-muted-foreground text-sm mb-4">
                 Let's discuss how we can work together to bring your ideas to life.
@@ -158,7 +158,7 @@ export default function Contact() {
               >
                 Schedule a Call <Send size={16} />
               </a>
-            </div>
+            </div> */}
           </motion.div>
         </div>
       </div>

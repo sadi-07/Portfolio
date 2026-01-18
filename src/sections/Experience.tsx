@@ -2,34 +2,41 @@ import { motion } from 'framer-motion';
 import { Briefcase, GraduationCap } from 'lucide-react';
 
 const experiences = [
-  {
-    type: 'work',
-    title: 'Full Stack Developer',
-    company: 'Tech Solutions Inc.',
-    period: '2023 - Present',
-    description: 'Leading development of enterprise web applications using React, Node.js, and MongoDB. Improved performance by 40% and reduced load times.',
-  },
-  {
-    type: 'work',
-    title: 'Frontend Developer',
-    company: 'Digital Agency BD',
-    period: '2022 - 2023',
-    description: 'Built responsive web applications for clients using React and Tailwind CSS. Collaborated with design teams to implement pixel-perfect UIs.',
-  },
+  // {
+  //   type: 'work',
+  //   title: 'Full Stack Developer',
+  //   company: 'Tech Solutions Inc.',
+  //   period: '2023 - Present',
+  //   description: 'Leading development of enterprise web applications using React, Node.js, and MongoDB. Improved performance by 40% and reduced load times.',
+  // },
+  // {
+  //   type: 'work',
+  //   title: 'Frontend Developer',
+  //   company: 'Digital Agency BD',
+  //   period: '2022 - 2023',
+  //   description: 'Built responsive web applications for clients using React and Tailwind CSS. Collaborated with design teams to implement pixel-perfect UIs.',
+  // },
   {
     type: 'education',
     title: 'B.Sc. in Computer Science',
-    company: 'University of Dhaka',
-    period: '2019 - 2023',
-    description: 'Graduated with honors. Focused on web technologies, algorithms, and software engineering principles.',
+    company: 'International Islamic University Chittagong',
+    period: '2025 - On Going',
+    description: 'Focused on web technologies, algorithms, and software engineering principles.',
   },
   {
-    type: 'work',
-    title: 'Junior Developer',
-    company: 'StartupXYZ',
-    period: '2021 - 2022',
-    description: 'Started my professional journey building web solutions. Learned agile methodologies and collaborative development.',
+    type: 'education',
+    title: 'Intermediate in Science',
+    company: 'Hathazari Govt. College',
+    period: '2022 - 2023',
+    description: 'Focused on web technologies, algorithms, and software engineering principles.',
   },
+  // {
+  //   type: 'work',
+  //   title: 'Junior Developer',
+  //   company: 'StartupXYZ',
+  //   period: '2021 - 2022',
+  //   description: 'Started my professional journey building web solutions. Learned agile methodologies and collaborative development.',
+  // },
 ];
 
 export default function Experience() {
@@ -46,7 +53,7 @@ export default function Experience() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <span className="text-accent font-mono text-sm tracking-wider">MY JOURNEY</span>
+          {/* <span className="text-accent font-mono text-sm tracking-wider">MY JOURNEY</span> */}
           <h2 className="text-4xl md:text-5xl font-bold mt-2">
             Experience & <span className="gradient-text">Education</span>
           </h2>
