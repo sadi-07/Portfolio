@@ -19,7 +19,7 @@ export default function Contact() {
       {/* Background decorations */}
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[150px]" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-neon-cyan/5 rounded-full blur-[120px]" />
-      
+
       <div className="max-w-6xl mx-auto relative z-10">
         <motion.div
           className="text-center mb-16"
@@ -36,7 +36,7 @@ export default function Contact() {
             Have a project in mind or want to collaborate? I'd love to hear from you. Let's create something amazing together!
           </p>
         </motion.div>
-        
+
         <div className="grid lg:grid-cols-2 gap-12">
           {/* Contact form */}
           <motion.div
@@ -47,44 +47,64 @@ export default function Contact() {
             transition={{ duration: 0.6 }}
           >
             <h3 className="text-2xl font-semibold mb-6">Send a Message</h3>
-            <form className="space-y-6">
+
+            <form
+              className="space-y-6"
+              action="https://formspree.io/f/xwvokpnd"
+              method="POST"
+            >
               <div className="grid md:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-sm font-medium mb-2">Name</label>
-                  <input 
+                  <input
                     type="text"
+                    name="name"
                     placeholder="Your name"
                     className="w-full px-4 py-3 bg-secondary/50 border border-glass-border rounded-xl focus:outline-none focus:border-primary transition-colors"
+                    required
                   />
                 </div>
+
                 <div>
                   <label className="block text-sm font-medium mb-2">Email</label>
-                  <input 
+                  <input
                     type="email"
+                    name="email"
                     placeholder="your@email.com"
                     className="w-full px-4 py-3 bg-secondary/50 border border-glass-border rounded-xl focus:outline-none focus:border-primary transition-colors"
+                    required
                   />
                 </div>
               </div>
-              
+
               <div>
                 <label className="block text-sm font-medium mb-2">Subject</label>
-                <input 
+                <input
                   type="text"
+                  name="subject"
                   placeholder="What's this about?"
                   className="w-full px-4 py-3 bg-secondary/50 border border-glass-border rounded-xl focus:outline-none focus:border-primary transition-colors"
                 />
               </div>
-              
+
               <div>
                 <label className="block text-sm font-medium mb-2">Message</label>
-                <textarea 
+                <textarea
                   rows={5}
+                  name="message"
                   placeholder="Tell me about your project..."
                   className="w-full px-4 py-3 bg-secondary/50 border border-glass-border rounded-xl focus:outline-none focus:border-primary transition-colors resize-none"
+                  required
                 />
               </div>
+
               
+              <input
+                type="text"
+                name="_gotcha"
+                style={{ display: "none" }}
+              />
+
               <motion.button
                 type="submit"
                 className="w-full py-4 bg-gradient-to-r from-primary to-neon-cyan text-primary-foreground rounded-xl font-semibold flex items-center justify-center gap-2 neon-border"
@@ -95,8 +115,9 @@ export default function Contact() {
                 Send Message
               </motion.button>
             </form>
+
           </motion.div>
-          
+
           {/* Contact info */}
           <motion.div
             className="space-y-6"
@@ -126,7 +147,7 @@ export default function Contact() {
                 ))}
               </div>
             </div>
-            
+
             <div className="glass-strong rounded-3xl p-8">
               <h3 className="text-xl font-semibold mb-6">Follow Me</h3>
               <div className="flex gap-4">
@@ -145,7 +166,7 @@ export default function Contact() {
                 ))}
               </div>
             </div>
-            
+
             {/* CTA */}
             {/* <div className="glass-strong rounded-3xl p-8 bg-gradient-to-br from-primary/10 to-neon-cyan/10 border-primary/20">
               <h3 className="text-xl font-semibold mb-2">Ready to start a project?</h3>

@@ -102,7 +102,8 @@ export default function Hero() {
               transition={{ delay: 0.7 }}
             >
               <a 
-                href="#" 
+                href="/ResumeOfSadi.pdf"
+                download="ResumeOfSadi.pdf"
                 className="px-8 py-4 bg-gradient-to-r from-primary to-neon-pink text-primary-foreground rounded-xl font-semibold hover:opacity-90 transition-all neon-border text-center"
               >
                 Download Resume
